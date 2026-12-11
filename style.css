@@ -180,3 +180,428 @@ body {
         display: block;
     }
 }
+
+/* ================================= */
+/* MEMPOS LAB - WEBSITE DESIGN       */
+/* ================================= */
+
+:root {
+    --paper: #faf9f6;
+    --ink: #1904a8;
+    --electric-blue: #1904a8;
+    --cyan: #32cdff;
+    --black: #101010;
+}
+
+
+/* ================================= */
+/* GENERAL SETTINGS                  */
+/* ================================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+a {
+    color: inherit;
+}
+
+.mempos-hero {
+    width: 100%;
+    height: 100vh;
+    height: 100svh;
+}
+
+
+/* ================================= */
+/* SCROLL INDICATOR                  */
+/* ================================= */
+
+.scroll-cue {
+    position: absolute;
+    bottom: 30px;
+    left: 5vw;
+
+    color: white;
+
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+
+    text-decoration: none;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.7s ease;
+}
+
+.scroll-cue.ready {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-cue:hover {
+    color: var(--cyan);
+}
+
+
+/* ================================= */
+/* NAVIGATION BAR                    */
+/* ================================= */
+
+.lab-nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 5vw;
+
+    background: var(--paper);
+    color: var(--ink);
+
+    border-bottom: 1px solid #1904a82b;
+
+    font-family: Arial, sans-serif;
+}
+
+.wordmark {
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -0.06em;
+
+    text-decoration: none;
+}
+
+
+/* ================================= */
+/* DROPDOWN MENU                     */
+/* ================================= */
+
+.lab-menu {
+    position: relative;
+}
+
+.lab-menu summary {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 10px 15px;
+
+    border: 1px solid var(--ink);
+
+    font-size: 14px;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+.lab-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.lab-menu summary span {
+    font-size: 18px;
+    transition: transform 0.3s ease;
+}
+
+.lab-menu[open] summary span {
+    transform: rotate(45deg);
+}
+
+.menu-links {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 12px);
+
+    width: min(390px, 90vw);
+
+    padding: 18px 25px;
+
+    background: var(--electric-blue);
+    color: white;
+
+    box-shadow: 0 14px 30px #0002;
+}
+
+.menu-links a {
+    display: block;
+
+    padding: 17px 0;
+
+    font-size: 17px;
+    text-decoration: none;
+
+    border-bottom: 1px solid #ffffff40;
+}
+
+.menu-links a:last-child {
+    border: none;
+}
+
+.menu-links a:hover {
+    color: var(--cyan);
+}
+
+.menu-links a:focus-visible {
+    text-decoration: underline;
+}
+
+
+/* ================================= */
+/* MAIN CONTENT                      */
+/* ================================= */
+
+.lab-content {
+    background: var(--paper);
+    color: var(--ink);
+
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.editorial-section {
+    padding: clamp(55px, 8vw, 125px) 7vw;
+
+    border-bottom: 1px solid #1904a82b;
+}
+
+.section-kicker {
+    margin-bottom: 25px;
+
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+
+    text-transform: uppercase;
+}
+
+
+/* ================================= */
+/* TYPOGRAPHY                        */
+/* ================================= */
+
+.lab-content h2 {
+    font-size: clamp(42px, 7vw, 110px);
+    font-weight: 400;
+
+    letter-spacing: -0.055em;
+    line-height: 0.97;
+
+    margin: 0 0 38px;
+}
+
+.lab-content p {
+    font-size: clamp(19px, 2.1vw, 29px);
+
+    line-height: 1.45;
+
+    margin: 0 0 24px;
+}
+
+.intro-copy {
+    max-width: 780px;
+}
+
+
+/* ================================= */
+/* EDITORIAL GRID                    */
+/* ================================= */
+
+.editorial-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1.15fr;
+
+    gap: 7vw;
+    align-items: center;
+}
+
+.portrait-grid {
+    grid-template-columns: 0.85fr 1.2fr;
+}
+
+
+/* ================================= */
+/* IMAGE PLACEHOLDERS                */
+/* ================================= */
+
+.image-slot {
+    position: relative;
+
+    display: grid;
+    place-items: center;
+
+    min-height: 280px;
+
+    background: #e8e6ee;
+    color: var(--ink);
+
+    overflow: hidden;
+}
+
+.image-slot span {
+    position: absolute;
+
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+
+    line-height: 1.4;
+}
+
+.image-slot img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.eeg-slot {
+    background: var(--black);
+    color: white;
+
+    aspect-ratio: 3 / 2;
+}
+
+.portrait-slot {
+    background: #dedbe8;
+
+    aspect-ratio: 4 / 5;
+}
+
+.research-slot {
+    aspect-ratio: 4 / 3;
+}
+
+.team-slot {
+    aspect-ratio: 4 / 3;
+}
+
+
+/* ================================= */
+/* CURRENT RESEARCH                  */
+/* ================================= */
+
+.research-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 4vw;
+}
+
+.research-grid h3 {
+    font-size: clamp(25px, 3vw, 40px);
+    font-weight: 400;
+
+    margin: 22px 0 12px;
+}
+
+.research-grid p {
+    font-size: 20px;
+}
+
+
+/* ================================= */
+/* PARTICIPANT SECTION               */
+/* ================================= */
+
+.participant-section {
+    min-height: 65vh;
+
+    padding: 8vw 7vw;
+
+    background: var(--electric-blue);
+    color: white;
+}
+
+
+/* ================================= */
+/* FOOTER                            */
+/* ================================= */
+
+.lab-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+    padding: 25px 7vw;
+
+    background: var(--electric-blue);
+    color: white;
+
+    font-family: 'Courier New', monospace;
+    font-size: 12px;
+
+    border-top: 1px solid #ffffff40;
+}
+
+.lab-footer a {
+    text-decoration: none;
+}
+
+
+/* ================================= */
+/* RESPONSIVE DESIGN                 */
+/* ================================= */
+
+@media (max-width: 700px) {
+
+    .editorial-grid,
+    .research-grid,
+    .portrait-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .image-slot {
+        min-height: 220px;
+    }
+
+    .lab-content h2 {
+        margin-bottom: 25px;
+    }
+
+    .scroll-cue {
+        bottom: 24px;
+        font-size: 11px;
+    }
+
+    .participant-section {
+        padding: 60px 7vw;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .scroll-cue {
+        transition: none;
+    }
+
+}

@@ -7,30 +7,387 @@
 
     <title>MeMPOS LAB</title>
 
-    <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- INTRO ANIMATION -->
-    <section class="mempos-hero" aria-label="MeMPOS LAB">
+    <!-- ================================= -->
+    <!-- INTRO ANIMATION                   -->
+    <!-- ================================= -->
 
-        <!-- ASCII particle animation -->
+    <section class="mempos-hero" id="top" aria-label="MeMPOS LAB">
+
         <canvas id="ocean" aria-hidden="true"></canvas>
 
-        <!-- Laboratory title -->
         <h1 id="lab-title">MeMPOS LAB</h1>
 
-        <!-- Replay animation -->
+        <a class="scroll-cue" href="#navigation">
+            Scroll to explore ↓
+        </a>
+
         <button id="replay" type="button">
             Replay intro ↻
         </button>
 
     </section>
 
-    <!-- JavaScript -->
+
+    <!-- ================================= -->
+    <!-- NAVIGATION BAR                    -->
+    <!-- ================================= -->
+
+    <nav class="lab-nav" id="navigation" aria-label="Main navigation">
+
+        <a class="wordmark" href="#top">
+            MeMPOS LAB
+        </a>
+
+        <details class="lab-menu">
+
+            <summary>
+                Menu <span>+</span>
+            </summary>
+
+            <div class="menu-links">
+
+                <a href="#mills">
+                    About Dr. Mills
+                </a>
+
+                <a href="#research">
+                    Current research
+                </a>
+
+                <a href="#join">
+                    How to be part of MeMPOS LAB
+                </a>
+
+                <a href="#participate">
+                    Want to be a participant?
+                </a>
+
+            </div>
+
+        </details>
+
+    </nav>
+
+
+    <!-- ================================= -->
+    <!-- MAIN CONTENT                      -->
+    <!-- ================================= -->
+
+    <main class="lab-content">
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="editorial-section" id="welcome">
+
+            <div class="section-kicker">
+                University of San Diego / MeMPOS LAB
+            </div>
+
+            <h2>
+                Exploring the dynamics<br>
+                of the human brain.
+            </h2>
+
+            <div class="editorial-grid">
+
+                <div class="section-copy">
+
+                    <p>
+                        At the intersection of physics,
+                        biophysics, and neuroscience,
+                        MeMPOS LAB explores how the brain
+                        integrates spatial information and
+                        shifts between brain states.
+                    </p>
+
+                    <p>
+                        We combine electroencephalography
+                        (EEG) with behavioral studies to
+                        investigate the relationship between
+                        brain activity and behavior.
+                    </p>
+
+                </div>
+
+                <div class="image-slot eeg-slot">
+
+                    <!-- Future EEG image -->
+
+                    <span>EEG visualization</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT DR. MILLS -->
+
+        <section class="editorial-section" id="mills">
+
+            <div class="section-kicker">
+                01 / People
+            </div>
+
+            <div class="editorial-grid portrait-grid">
+
+                <div class="image-slot portrait-slot">
+
+                    <!-- Future portrait -->
+
+                    <span>Portrait of Dr. Mills</span>
+
+                </div>
+
+                <div class="section-copy">
+
+                    <h2>
+                        About<br>
+                        Dr. Mills.
+                    </h2>
+
+                    <p>
+                        Dr. Elizabeth Mills directs
+                        MeMPOS LAB at the University
+                        of San Diego.
+                    </p>
+
+                    <!-- Add biography here -->
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CURRENT RESEARCH -->
+
+        <section class="editorial-section" id="research">
+
+            <div class="section-kicker">
+                02 / Science
+            </div>
+
+            <h2>Current research.</h2>
+
+            <p class="intro-copy">
+                Our research combines measurements of
+                electrical brain activity with behavioral
+                observations.
+            </p>
+
+            <div class="research-grid">
+
+                <!-- RESEARCH PROJECT 01 -->
+
+                <article class="research-project">
+
+                    <div class="image-slot research-slot">
+
+                        <!-- Future research image -->
+
+                        <span>EEG equipment</span>
+
+                    </div>
+
+                    <h3>Electroencephalography</h3>
+
+                    <p>
+                        Recording brain activity and examining
+                        patterns of neural oscillations.
+                    </p>
+
+                </article>
+
+
+                <!-- RESEARCH PROJECT 02 -->
+
+                <article class="research-project">
+
+                    <div class="image-slot research-slot">
+
+                        <!-- Future research image -->
+
+                        <span>Behavioral experiment</span>
+
+                    </div>
+
+                    <h3>Behavioral studies</h3>
+
+                    <p>
+                        Exploring how behavior relates to
+                        changes in cognitive and physiological
+                        states.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOIN THE LAB -->
+
+        <section class="editorial-section" id="join">
+
+            <div class="section-kicker">
+                03 / The team
+            </div>
+
+            <div class="editorial-grid">
+
+                <div class="section-copy">
+
+                    <h2>
+                        Be part of<br>
+                        MeMPOS LAB.
+                    </h2>
+
+                    <p>
+                        Interested in research at the
+                        intersection of physics and
+                        neuroscience?
+                    </p>
+
+                    <p>
+                        Discover opportunities to get
+                        involved with our laboratory.
+                    </p>
+
+                    <!-- Add application information here -->
+
+                </div>
+
+                <div class="image-slot team-slot">
+
+                    <!-- Future team photograph -->
+
+                    <span>MeMPOS LAB research team</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PARTICIPANT RECRUITMENT -->
+
+        <section class="participant-section" id="participate">
+
+            <div class="section-kicker">
+                04 / Participate
+            </div>
+
+            <h2>
+                Want to be<br>
+                a participant?
+            </h2>
+
+            <p>
+                Help us explore the human brain
+                through research.
+            </p>
+
+            <!-- Add study information and signup link here -->
+
+        </section>
+
+    </main>
+
+
+    <!-- ================================= -->
+    <!-- FOOTER                            -->
+    <!-- ================================= -->
+
+    <footer class="lab-footer">
+
+        <a href="#top">MeMPOS LAB ↑</a>
+
+        <span>University of San Diego</span>
+
+    </footer>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT                        -->
+    <!-- ================================= -->
+
     <script src="ocean.js"></script>
+
+    <script>
+
+        // Navigation menu
+
+        const menu = document.querySelector('.lab-menu');
+
+        menu.querySelectorAll('a').forEach(link => {
+
+            link.addEventListener('click', () => {
+                menu.open = false;
+            });
+
+        });
+
+        document.addEventListener('click', event => {
+
+            if (!menu.contains(event.target)) {
+                menu.open = false;
+            }
+
+        });
+
+        document.addEventListener('keydown', event => {
+
+            if (event.key === 'Escape' && menu.open) {
+                menu.open = false;
+                menu.querySelector('summary').focus();
+            }
+
+        });
+
+
+        // Scroll indicator after intro
+
+        const replayButton = document.querySelector('#replay');
+        const scrollCue = document.querySelector('.scroll-cue');
+
+        let cueTimer;
+
+        function showCue() {
+
+            clearTimeout(cueTimer);
+
+            scrollCue.classList.remove('ready');
+
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+
+                scrollCue.classList.add('ready');
+
+            } else {
+
+                cueTimer = setTimeout(() => {
+                    scrollCue.classList.add('ready');
+                }, 11800);
+
+            }
+
+        }
+
+        replayButton.addEventListener('click', showCue);
+
+        showCue();
+
+    </script>
 
 </body>
 
